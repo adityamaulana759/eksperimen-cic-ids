@@ -1,0 +1,14 @@
+# Python 3.12.10; versions from hasil_FIX3/environment_and_config.json
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+scipy==1.18.1
+psutil==7.2.2
+# version not recorded
+matplotlib
+seaborn
+joblib
+openpyxl
+ipykernel

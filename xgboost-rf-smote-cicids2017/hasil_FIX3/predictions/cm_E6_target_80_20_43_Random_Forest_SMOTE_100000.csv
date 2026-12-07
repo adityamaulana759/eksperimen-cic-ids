@@ -1,0 +1,8 @@
+﻿,BENIGN,DoS,DDoS,PortScan,Brute Force,Web Attack,Other Attack
+BENIGN,59901,20,2,25,1,2,49
+DoS,24,38718,1,0,0,4,0
+DDoS,5,2,25596,0,0,0,0
+PortScan,24,4,0,18134,0,2,0
+Brute Force,0,0,0,0,1830,0,0
+Web Attack,1,0,0,0,0,428,0
+Other Attack,17,0,0,0,0,0,383

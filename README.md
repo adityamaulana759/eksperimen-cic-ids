@@ -1,5 +1,10 @@
 # eksperimen-cic-ids
 
+Repositori ini memuat kode untuk dua naskah:
+
+1. **"Comparative Evaluation of XGBoost and Random Forest with SMOTE for Network Intrusion Detection"**: lihat folder [`xgboost-rf-smote-cicids2017/`](xgboost-rf-smote-cicids2017/).
+2. **"Cross-Dataset Generalization of Minority and Low-Rate Attack Detection"**: file di folder utama, dijelaskan di bawah.
+
 Kode untuk naskah **"Cross-Dataset Generalization of Minority and Low-Rate Attack Detection: An Ablation Study on CIC-IDS2017 and CSE-CIC-IDS2018"**.
 
 ## Isi repositori

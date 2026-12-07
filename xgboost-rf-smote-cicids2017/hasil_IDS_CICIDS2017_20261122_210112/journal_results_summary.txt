@@ -1,0 +1,32 @@
+
+RINGKASAN EKSPERIMEN IDS CIC-IDS2017
+Tanggal run: 20261122_210112
+Jumlah baris setelah pemetaan label: 2,830,743
+Jumlah baris setelah hapus duplikat & sampling: 725,863
+Jumlah fitur: 63
+Distribusi kelas (data yang dipakai eksperimen):
+Target_7Class
+BENIGN          300000
+DoS             193733
+DDoS            128016
+PortScan         90819
+Brute Force       9152
+Web Attack        2143
+Other Attack      2000
+
+Eksperimen dengan F1-macro tertinggi:
+Model: XGBoost + SMOTE
+Split: 90:10
+Accuracy: 0.999325
+Precision macro: 0.988276
+Recall macro: 0.998982
+F1 macro: 0.993469
+Specificity macro: 0.999886
+ROC-AUC OVR macro: 0.999982965808275
+
+CATATAN:
+- Ringkasan ini bersifat deskriptif dan bukan kesimpulan ilmiah otomatis.
+- Pastikan pemetaan kelas, preprocessing, dan pemilihan file dijelaskan di bagian metode.
+- Laporkan metrik per kelas karena accuracy dapat bias pada data tidak seimbang.
+- Untuk perbandingan yang adil, gunakan file, fitur, random_state, dan split yang sama pada seluruh model.
+- Pertimbangkan pengulangan eksperimen dengan beberapa random seed dan uji statistik jika ditujukan untuk publikasi.

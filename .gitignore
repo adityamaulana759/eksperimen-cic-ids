@@ -13,3 +13,9 @@ venv/
 
 # Pengaturan editor
 .vscode/
+
+# Hasil eksperimen (CSV kecil) tetap disertakan
+!xgboost-rf-smote-cicids2017/**/*.csv
+# Model dan prediksi mentah terlalu besar
+*.joblib
+*.npz

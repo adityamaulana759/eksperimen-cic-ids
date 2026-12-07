@@ -1,0 +1,16 @@
+{
+  "rows_before": 2830743,
+  "rows_after": 725863,
+  "max_per_class": 300000,
+  "natural_benign_share_after_dedup": 0.8296236552041714,
+  "extra_benign_pool_size": 700000,
+  "class_distribution_after": {
+    "BENIGN": 300000,
+    "DoS": 193733,
+    "DDoS": 128016,
+    "PortScan": 90819,
+    "Brute Force": 9152,
+    "Web Attack": 2143,
+    "Other Attack": 2000
+  }
+}

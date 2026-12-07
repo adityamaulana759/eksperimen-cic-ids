@@ -1,0 +1,38 @@
+{
+  "rows_after_label_mapping": 2830743,
+  "features_after_cleaning": 63,
+  "classes_present": [
+    "BENIGN",
+    "DoS",
+    "DDoS",
+    "PortScan",
+    "Brute Force",
+    "Web Attack",
+    "Other Attack"
+  ],
+  "removed_all_nan_features": [],
+  "removed_constant_features": [
+    "Bwd_PSH_Flags",
+    "Bwd_URG_Flags",
+    "Fwd_Avg_Bytes_Bulk",
+    "Fwd_Avg_Packets_Bulk",
+    "Fwd_Avg_Bulk_Rate",
+    "Bwd_Avg_Bytes_Bulk",
+    "Bwd_Avg_Packets_Bulk",
+    "Bwd_Avg_Bulk_Rate"
+  ],
+  "removed_duplicate_features": [
+    "SYN_Flag_Count (identik dengan Fwd_PSH_Flags)",
+    "CWE_Flag_Count (identik dengan Fwd_URG_Flags)",
+    "Avg_Fwd_Segment_Size (identik dengan Fwd_Packet_Length_Mean)",
+    "Avg_Bwd_Segment_Size (identik dengan Bwd_Packet_Length_Mean)",
+    "Fwd_Header_Length_1 (identik dengan Fwd_Header_Length)",
+    "Subflow_Fwd_Packets (identik dengan Total_Fwd_Packets)",
+    "Subflow_Bwd_Packets (identik dengan Total_Backward_Packets)"
+  ],
+  "dropped_identifier_columns": [
+    "Label",
+    "_source_file"
+  ],
+  "label_column": "Label"
+}

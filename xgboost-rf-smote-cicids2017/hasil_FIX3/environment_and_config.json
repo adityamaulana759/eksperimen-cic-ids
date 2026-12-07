@@ -1,0 +1,107 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "ram_gb": 7.9,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "xgboost": "3.4.1",
+    "scipy": "1.18.1",
+    "psutil": "7.2.2"
+  },
+  "config": {
+    "RUN_PROFILE": "LENGKAP",
+    "N_CORES": 4,
+    "RANDOM_STATE": 42,
+    "SEEDS": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "SPLITS": [
+      [
+        0.9,
+        0.1
+      ],
+      [
+        0.8,
+        0.2
+      ],
+      [
+        0.7,
+        0.3
+      ]
+    ],
+    "MAX_PER_CLASS": 300000,
+    "EXTRA_BENIGN_MAX": 700000,
+    "SMOTE_TARGET": 50000,
+    "RUN_E1_MAIN": false,
+    "RUN_E2_BLOCK": false,
+    "BLOCK_SIZE": 1000,
+    "RUN_E3_TEMPORAL": false,
+    "RUN_E4_CHECKS": false,
+    "RUN_E5_ALTERNATIVES": false,
+    "RUN_E6_SMOTE_TARGETS": false,
+    "SMOTE_TARGETS_TEST": [
+      10000,
+      25000,
+      100000
+    ],
+    "RUN_E7_BENIGN_CAP": false,
+    "BENIGN_CAPS_TEST": [
+      150000,
+      600000
+    ],
+    "SENS_SEEDS": [
+      42,
+      43,
+      44
+    ],
+    "RUN_E8_HPO": false,
+    "HPO_ITER": 15,
+    "RUN_E9_EXTRA_SEEDS": false,
+    "EXTRA_SEEDS": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "RUN_E10_TEMPORAL_CUTS": true,
+    "TEMPORAL_CUTS": [
+      0.6,
+      0.7,
+      0.75,
+      0.85
+    ],
+    "CLASS_NAMES": [
+      "BENIGN",
+      "DoS",
+      "DDoS",
+      "PortScan",
+      "Brute Force",
+      "Web Attack",
+      "Other Attack"
+    ],
+    "K": 7
+  },
+  "started": "2026-12-04T22:54:53.154329",
+  "finished": "2026-12-04T23:27:56.934608",
+  "rows_per_file": {
+    "E10_temporal_cuts.csv": 16,
+    "E1_main.csv": 80,
+    "E2_block.csv": 20,
+    "E3_temporal.csv": 4,
+    "E4_smote_validity.csv": 48,
+    "E5_alternatives.csv": 30,
+    "E6_smote_targets.csv": 18,
+    "E7_benign_cap.csv": 12,
+    "E8_hpo_search.csv": 30,
+    "E8_tuned.csv": 10
+  }
+}

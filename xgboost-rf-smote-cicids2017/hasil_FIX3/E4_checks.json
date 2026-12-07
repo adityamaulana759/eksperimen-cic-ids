@@ -1,0 +1,28 @@
+{
+  "conflicting_label_groups": 719,
+  "conflicting_label_rows": 1438,
+  "conflicting_label_pairs": {
+    "BENIGN / PortScan": 564,
+    "BENIGN / DoS": 152,
+    "BENIGN / DDoS": 3
+  },
+  "conflicting_rows_per_class": {
+    "BENIGN": 719,
+    "PortScan": 564,
+    "DoS": 152,
+    "DDoS": 3
+  },
+  "random80_20_seed42_test_rows_identical_to_train": 39,
+  "random80_20_seed42_share": 0.00026864499597032505,
+  "random80_20_seed42_same_label": 0,
+  "random80_20_seed42_different_label": 39,
+  "block_seed42_test_rows_identical_to_train": 15,
+  "block_seed42_share": 0.00010328871260948603,
+  "block_seed42_same_label": 0,
+  "block_seed42_different_label": 15,
+  "smote_any_feature_non_integer_share_by_class": {
+    "Brute Force": 0.9999765687239327,
+    "Web Attack": 0.9999378701901173,
+    "Other Attack": 0.9993181818181818
+  }
+}
