@@ -257,3 +257,150 @@
 [23:22:40] E10_temporal_cuts temporal85:15 seed 42 Random Forest                F1-macro=0.9280 PR-AUC=0.9855 latih=142s
 [23:24:49] E10_temporal_cuts temporal85:15 seed 42 XGBoost + SMOTE              F1-macro=0.9172 PR-AUC=0.9821 latih=126s
 [23:27:56] E10_temporal_cuts temporal85:15 seed 42 Random Forest + SMOTE        F1-macro=0.9407 PR-AUC=0.9838 latih=182s
+[09:24:18] E11: 20 run sudah tersedia (termasuk salinan dari E3/E10)
+[09:25:43] E11_temporal_seeds temporal60:40 seed 42 XGBoost + ClassWeight        F1-macro=0.7906 PR-AUC=0.8158 latih=79s
+[09:27:00] E11_temporal_seeds temporal60:40 seed 42 Random Forest + ClassWeight  F1-macro=0.7822 PR-AUC=0.8720 latih=71s
+[09:28:40] E11_temporal_seeds temporal70:30 seed 42 XGBoost + ClassWeight        F1-macro=0.8573 PR-AUC=0.8813 latih=94s
+[09:30:14] E11_temporal_seeds temporal70:30 seed 42 Random Forest + ClassWeight  F1-macro=0.8704 PR-AUC=0.8746 latih=88s
+[09:32:00] E11_temporal_seeds temporal75:25 seed 42 XGBoost + ClassWeight        F1-macro=0.8218 PR-AUC=0.9291 latih=101s
+[09:33:40] E11_temporal_seeds temporal75:25 seed 42 Random Forest + ClassWeight  F1-macro=0.8395 PR-AUC=0.8721 latih=96s
+[09:35:24] E11_temporal_seeds temporal80:20 seed 42 XGBoost + ClassWeight        F1-macro=0.9355 PR-AUC=0.9834 latih=101s
+[09:37:10] E11_temporal_seeds temporal80:20 seed 42 Random Forest + ClassWeight  F1-macro=0.9500 PR-AUC=0.9849 latih=102s
+[09:39:00] E11_temporal_seeds temporal85:15 seed 42 XGBoost + ClassWeight        F1-macro=0.9199 PR-AUC=0.9823 latih=107s
+[09:40:49] E11_temporal_seeds temporal85:15 seed 42 Random Forest + ClassWeight  F1-macro=0.9437 PR-AUC=0.9848 latih=106s
+[09:42:21] E11_temporal_seeds temporal60:40 seed 43 XGBoost                      F1-macro=0.7995 PR-AUC=0.8053 latih=82s
+[09:44:22] E11_temporal_seeds temporal60:40 seed 43 Random Forest                F1-macro=0.7911 PR-AUC=0.7886 latih=114s
+[09:46:05] E11_temporal_seeds temporal60:40 seed 43 XGBoost + SMOTE              F1-macro=0.7874 PR-AUC=0.8377 latih=96s
+[09:48:28] E11_temporal_seeds temporal60:40 seed 43 Random Forest + SMOTE        F1-macro=0.7807 PR-AUC=0.8569 latih=136s
+[09:49:46] E11_temporal_seeds temporal60:40 seed 43 XGBoost + ClassWeight        F1-macro=0.7896 PR-AUC=0.8116 latih=72s
+[09:51:03] E11_temporal_seeds temporal60:40 seed 43 Random Forest + ClassWeight  F1-macro=0.7812 PR-AUC=0.8562 latih=71s
+[09:52:42] E11_temporal_seeds temporal70:30 seed 43 XGBoost                      F1-macro=0.8603 PR-AUC=0.8829 latih=94s
+[09:54:52] E11_temporal_seeds temporal70:30 seed 43 Random Forest                F1-macro=0.8710 PR-AUC=0.8747 latih=125s
+[09:57:02] E11_temporal_seeds temporal70:30 seed 43 XGBoost + SMOTE              F1-macro=0.8567 PR-AUC=0.8804 latih=124s
+[09:59:58] E11_temporal_seeds temporal70:30 seed 43 Random Forest + SMOTE        F1-macro=0.8680 PR-AUC=0.8741 latih=169s
+[10:01:34] E11_temporal_seeds temporal70:30 seed 43 XGBoost + ClassWeight        F1-macro=0.8567 PR-AUC=0.8870 latih=92s
+[10:03:07] E11_temporal_seeds temporal70:30 seed 43 Random Forest + ClassWeight  F1-macro=0.8697 PR-AUC=0.8749 latih=87s
+[10:04:53] E11_temporal_seeds temporal75:25 seed 43 XGBoost                      F1-macro=0.8303 PR-AUC=0.9162 latih=101s
+[10:07:47] E11_temporal_seeds temporal75:25 seed 43 Random Forest                F1-macro=0.8339 PR-AUC=0.8579 latih=167s
+[10:10:54] E11_temporal_seeds temporal75:25 seed 43 XGBoost + SMOTE              F1-macro=0.8491 PR-AUC=0.9097 latih=180s
+[10:14:44] E11_temporal_seeds temporal75:25 seed 43 Random Forest + SMOTE        F1-macro=0.8566 PR-AUC=0.8773 latih=222s
+[10:17:04] E11_temporal_seeds temporal75:25 seed 43 XGBoost + ClassWeight        F1-macro=0.8274 PR-AUC=0.9247 latih=134s
+[10:19:14] E11_temporal_seeds temporal75:25 seed 43 Random Forest + ClassWeight  F1-macro=0.8414 PR-AUC=0.8720 latih=125s
+[10:21:44] E11_temporal_seeds temporal80:20 seed 43 XGBoost                      F1-macro=0.9107 PR-AUC=0.9786 latih=143s
+[10:24:52] E11_temporal_seeds temporal80:20 seed 43 Random Forest                F1-macro=0.9121 PR-AUC=0.9795 latih=183s
+[10:28:01] E11_temporal_seeds temporal80:20 seed 43 XGBoost + SMOTE              F1-macro=0.9259 PR-AUC=0.9746 latih=183s
+[10:32:04] E11_temporal_seeds temporal80:20 seed 43 Random Forest + SMOTE        F1-macro=0.9414 PR-AUC=0.9789 latih=235s
+[10:34:29] E11_temporal_seeds temporal80:20 seed 43 XGBoost + ClassWeight        F1-macro=0.9327 PR-AUC=0.9839 latih=141s
+[10:36:44] E11_temporal_seeds temporal80:20 seed 43 Random Forest + ClassWeight  F1-macro=0.9479 PR-AUC=0.9842 latih=130s
+[10:39:17] E11_temporal_seeds temporal85:15 seed 43 XGBoost                      F1-macro=0.9070 PR-AUC=0.9787 latih=149s
+[10:42:33] E11_temporal_seeds temporal85:15 seed 43 Random Forest                F1-macro=0.9284 PR-AUC=0.9839 latih=191s
+[10:45:48] E11_temporal_seeds temporal85:15 seed 43 XGBoost + SMOTE              F1-macro=0.9103 PR-AUC=0.9800 latih=189s
+[10:50:06] E11_temporal_seeds temporal85:15 seed 43 Random Forest + SMOTE        F1-macro=0.9394 PR-AUC=0.9821 latih=252s
+[10:52:44] E11_temporal_seeds temporal85:15 seed 43 XGBoost + ClassWeight        F1-macro=0.9189 PR-AUC=0.9820 latih=155s
+[10:55:04] E11_temporal_seeds temporal85:15 seed 43 Random Forest + ClassWeight  F1-macro=0.9430 PR-AUC=0.9849 latih=135s
+[10:56:59] E11_temporal_seeds temporal60:40 seed 44 XGBoost                      F1-macro=0.7988 PR-AUC=0.8071 latih=107s
+[10:59:22] E11_temporal_seeds temporal60:40 seed 44 Random Forest                F1-macro=0.7921 PR-AUC=0.7884 latih=135s
+[11:01:51] E11_temporal_seeds temporal60:40 seed 44 XGBoost + SMOTE              F1-macro=0.7892 PR-AUC=0.8792 latih=140s
+[11:04:50] E11_temporal_seeds temporal60:40 seed 44 Random Forest + SMOTE        F1-macro=0.7799 PR-AUC=0.7865 latih=169s
+[11:06:50] E11_temporal_seeds temporal60:40 seed 44 XGBoost + ClassWeight        F1-macro=0.7885 PR-AUC=0.8088 latih=112s
+[11:08:27] E11_temporal_seeds temporal60:40 seed 44 Random Forest + ClassWeight  F1-macro=0.7820 PR-AUC=0.7870 latih=89s
+[11:10:35] E11_temporal_seeds temporal70:30 seed 44 XGBoost                      F1-macro=0.8615 PR-AUC=0.8823 latih=121s
+[11:13:21] E11_temporal_seeds temporal70:30 seed 44 Random Forest                F1-macro=0.8697 PR-AUC=0.8751 latih=159s
+[11:15:21] E11_temporal_seeds temporal70:30 seed 44 XGBoost + SMOTE              F1-macro=0.8576 PR-AUC=0.8801 latih=114s
+[11:18:09] E11_temporal_seeds temporal70:30 seed 44 Random Forest + SMOTE        F1-macro=0.8697 PR-AUC=0.8746 latih=161s
+[11:19:40] E11_temporal_seeds temporal70:30 seed 44 XGBoost + ClassWeight        F1-macro=0.8578 PR-AUC=0.8843 latih=87s
+[11:21:09] E11_temporal_seeds temporal70:30 seed 44 Random Forest + ClassWeight  F1-macro=0.8696 PR-AUC=0.8747 latih=83s
+[11:22:49] E11_temporal_seeds temporal75:25 seed 44 XGBoost                      F1-macro=0.8309 PR-AUC=0.9143 latih=95s
+[11:25:06] E11_temporal_seeds temporal75:25 seed 44 Random Forest                F1-macro=0.8339 PR-AUC=0.8589 latih=133s
+[11:27:08] E11_temporal_seeds temporal75:25 seed 44 XGBoost + SMOTE              F1-macro=0.8402 PR-AUC=0.9098 latih=117s
+[11:30:06] E11_temporal_seeds temporal75:25 seed 44 Random Forest + SMOTE        F1-macro=0.8520 PR-AUC=0.8766 latih=172s
+[11:31:48] E11_temporal_seeds temporal75:25 seed 44 XGBoost + ClassWeight        F1-macro=0.8273 PR-AUC=0.9201 latih=97s
+[11:33:55] E11_temporal_seeds temporal75:25 seed 44 Random Forest + ClassWeight  F1-macro=0.8404 PR-AUC=0.8727 latih=121s
+[11:36:33] E11_temporal_seeds temporal80:20 seed 44 XGBoost                      F1-macro=0.9018 PR-AUC=0.9773 latih=153s
+[11:39:44] E11_temporal_seeds temporal80:20 seed 44 Random Forest                F1-macro=0.9094 PR-AUC=0.9792 latih=187s
+[11:42:54] E11_temporal_seeds temporal80:20 seed 44 XGBoost + SMOTE              F1-macro=0.9256 PR-AUC=0.9706 latih=183s
+[11:46:51] E11_temporal_seeds temporal80:20 seed 44 Random Forest + SMOTE        F1-macro=0.9435 PR-AUC=0.9793 latih=230s
+[11:49:13] E11_temporal_seeds temporal80:20 seed 44 XGBoost + ClassWeight        F1-macro=0.9465 PR-AUC=0.9843 latih=138s
+[11:51:23] E11_temporal_seeds temporal80:20 seed 44 Random Forest + ClassWeight  F1-macro=0.9490 PR-AUC=0.9843 latih=124s
+[11:54:00] E11_temporal_seeds temporal85:15 seed 44 XGBoost                      F1-macro=0.9126 PR-AUC=0.9695 latih=153s
+[11:57:33] E11_temporal_seeds temporal85:15 seed 44 Random Forest                F1-macro=0.9255 PR-AUC=0.9851 latih=208s
+[12:00:40] E11_temporal_seeds temporal85:15 seed 44 XGBoost + SMOTE              F1-macro=0.9243 PR-AUC=0.9832 latih=181s
+[12:04:59] E11_temporal_seeds temporal85:15 seed 44 Random Forest + SMOTE        F1-macro=0.9419 PR-AUC=0.9831 latih=253s
+[12:07:43] E11_temporal_seeds temporal85:15 seed 44 XGBoost + ClassWeight        F1-macro=0.9210 PR-AUC=0.9828 latih=160s
+[12:09:57] E11_temporal_seeds temporal85:15 seed 44 Random Forest + ClassWeight  F1-macro=0.9423 PR-AUC=0.9851 latih=130s
+[12:11:56] E11_temporal_seeds temporal60:40 seed 45 XGBoost                      F1-macro=0.7933 PR-AUC=0.8057 latih=110s
+[12:14:24] E11_temporal_seeds temporal60:40 seed 45 Random Forest                F1-macro=0.7947 PR-AUC=0.8605 latih=140s
+[12:17:04] E11_temporal_seeds temporal60:40 seed 45 XGBoost + SMOTE              F1-macro=0.7887 PR-AUC=0.8999 latih=150s
+[12:20:36] E11_temporal_seeds temporal60:40 seed 45 Random Forest + SMOTE        F1-macro=0.7801 PR-AUC=0.7856 latih=201s
+[12:22:34] E11_temporal_seeds temporal60:40 seed 45 XGBoost + ClassWeight        F1-macro=0.7898 PR-AUC=0.8183 latih=110s
+[12:24:14] E11_temporal_seeds temporal60:40 seed 45 Random Forest + ClassWeight  F1-macro=0.7816 PR-AUC=0.8579 latih=92s
+[12:26:29] E11_temporal_seeds temporal70:30 seed 45 XGBoost                      F1-macro=0.8632 PR-AUC=0.8869 latih=127s
+[12:29:13] E11_temporal_seeds temporal70:30 seed 45 Random Forest                F1-macro=0.8707 PR-AUC=0.8756 latih=157s
+[12:32:02] E11_temporal_seeds temporal70:30 seed 45 XGBoost + SMOTE              F1-macro=0.8565 PR-AUC=0.8814 latih=161s
+[12:35:38] E11_temporal_seeds temporal70:30 seed 45 Random Forest + SMOTE        F1-macro=0.8694 PR-AUC=0.8743 latih=207s
+[12:37:42] E11_temporal_seeds temporal70:30 seed 45 XGBoost + ClassWeight        F1-macro=0.8569 PR-AUC=0.8825 latih=118s
+[12:39:39] E11_temporal_seeds temporal70:30 seed 45 Random Forest + ClassWeight  F1-macro=0.8699 PR-AUC=0.8750 latih=111s
+[12:41:54] E11_temporal_seeds temporal75:25 seed 45 XGBoost                      F1-macro=0.8229 PR-AUC=0.9176 latih=129s
+[12:44:53] E11_temporal_seeds temporal75:25 seed 45 Random Forest                F1-macro=0.8331 PR-AUC=0.8592 latih=173s
+[12:47:15] E11_temporal_seeds temporal75:25 seed 45 XGBoost + SMOTE              F1-macro=0.8345 PR-AUC=0.9107 latih=137s
+[12:50:32] E11_temporal_seeds temporal75:25 seed 45 Random Forest + SMOTE        F1-macro=0.8532 PR-AUC=0.8762 latih=191s
+[12:52:47] E11_temporal_seeds temporal75:25 seed 45 XGBoost + ClassWeight        F1-macro=0.8279 PR-AUC=0.9265 latih=129s
+[12:54:26] E11_temporal_seeds temporal75:25 seed 45 Random Forest + ClassWeight  F1-macro=0.8413 PR-AUC=0.8715 latih=95s
+[12:56:11] E11_temporal_seeds temporal80:20 seed 45 XGBoost                      F1-macro=0.8996 PR-AUC=0.9771 latih=102s
+[12:58:37] E11_temporal_seeds temporal80:20 seed 45 Random Forest                F1-macro=0.9093 PR-AUC=0.9779 latih=142s
+[13:00:46] E11_temporal_seeds temporal80:20 seed 45 XGBoost + SMOTE              F1-macro=0.9297 PR-AUC=0.9787 latih=125s
+[13:03:50] E11_temporal_seeds temporal80:20 seed 45 Random Forest + SMOTE        F1-macro=0.9417 PR-AUC=0.9789 latih=179s
+[13:05:32] E11_temporal_seeds temporal80:20 seed 45 XGBoost + ClassWeight        F1-macro=0.9455 PR-AUC=0.9845 latih=99s
+[13:07:15] E11_temporal_seeds temporal80:20 seed 45 Random Forest + ClassWeight  F1-macro=0.9488 PR-AUC=0.9843 latih=100s
+[13:09:06] E11_temporal_seeds temporal85:15 seed 45 XGBoost                      F1-macro=0.9030 PR-AUC=0.9789 latih=109s
+[13:11:38] E11_temporal_seeds temporal85:15 seed 45 Random Forest                F1-macro=0.9270 PR-AUC=0.9837 latih=148s
+[13:13:52] E11_temporal_seeds temporal85:15 seed 45 XGBoost + SMOTE              F1-macro=0.9163 PR-AUC=0.9776 latih=130s
+[13:17:08] E11_temporal_seeds temporal85:15 seed 45 Random Forest + SMOTE        F1-macro=0.9432 PR-AUC=0.9824 latih=192s
+[13:18:55] E11_temporal_seeds temporal85:15 seed 45 XGBoost + ClassWeight        F1-macro=0.9248 PR-AUC=0.9829 latih=105s
+[13:20:44] E11_temporal_seeds temporal85:15 seed 45 Random Forest + ClassWeight  F1-macro=0.9430 PR-AUC=0.9847 latih=106s
+[13:22:05] E11_temporal_seeds temporal60:40 seed 46 XGBoost                      F1-macro=0.7942 PR-AUC=0.8081 latih=75s
+[13:23:54] E11_temporal_seeds temporal60:40 seed 46 Random Forest                F1-macro=0.7940 PR-AUC=0.7870 latih=103s
+[13:25:40] E11_temporal_seeds temporal60:40 seed 46 XGBoost + SMOTE              F1-macro=0.7901 PR-AUC=0.9047 latih=99s
+[13:28:06] E11_temporal_seeds temporal60:40 seed 46 Random Forest + SMOTE        F1-macro=0.7806 PR-AUC=0.7861 latih=138s
+[13:29:32] E11_temporal_seeds temporal60:40 seed 46 XGBoost + ClassWeight        F1-macro=0.7894 PR-AUC=0.8122 latih=81s
+[13:30:47] E11_temporal_seeds temporal60:40 seed 46 Random Forest + ClassWeight  F1-macro=0.7811 PR-AUC=0.8003 latih=69s
+[13:32:19] E11_temporal_seeds temporal70:30 seed 46 XGBoost                      F1-macro=0.8616 PR-AUC=0.8862 latih=87s
+[13:34:28] E11_temporal_seeds temporal70:30 seed 46 Random Forest                F1-macro=0.8708 PR-AUC=0.8754 latih=123s
+[13:36:24] E11_temporal_seeds temporal70:30 seed 46 XGBoost + SMOTE              F1-macro=0.8567 PR-AUC=0.8812 latih=112s
+[13:39:10] E11_temporal_seeds temporal70:30 seed 46 Random Forest + SMOTE        F1-macro=0.8690 PR-AUC=0.8738 latih=159s
+[13:40:41] E11_temporal_seeds temporal70:30 seed 46 XGBoost + ClassWeight        F1-macro=0.8586 PR-AUC=0.8857 latih=87s
+[13:42:09] E11_temporal_seeds temporal70:30 seed 46 Random Forest + ClassWeight  F1-macro=0.8695 PR-AUC=0.8749 latih=83s
+[13:43:48] E11_temporal_seeds temporal75:25 seed 46 XGBoost                      F1-macro=0.8193 PR-AUC=0.9110 latih=96s
+[13:46:04] E11_temporal_seeds temporal75:25 seed 46 Random Forest                F1-macro=0.8338 PR-AUC=0.8586 latih=131s
+[13:48:10] E11_temporal_seeds temporal75:25 seed 46 XGBoost + SMOTE              F1-macro=0.8475 PR-AUC=0.9143 latih=122s
+[13:51:05] E11_temporal_seeds temporal75:25 seed 46 Random Forest + SMOTE        F1-macro=0.8557 PR-AUC=0.8794 latih=169s
+[13:52:41] E11_temporal_seeds temporal75:25 seed 46 XGBoost + ClassWeight        F1-macro=0.8255 PR-AUC=0.9257 latih=93s
+[13:54:15] E11_temporal_seeds temporal75:25 seed 46 Random Forest + ClassWeight  F1-macro=0.8407 PR-AUC=0.8714 latih=90s
+[13:55:58] E11_temporal_seeds temporal80:20 seed 46 XGBoost                      F1-macro=0.9043 PR-AUC=0.9776 latih=100s
+[13:58:24] E11_temporal_seeds temporal80:20 seed 46 Random Forest                F1-macro=0.9078 PR-AUC=0.9788 latih=142s
+[14:00:33] E11_temporal_seeds temporal80:20 seed 46 XGBoost + SMOTE              F1-macro=0.9292 PR-AUC=0.9777 latih=125s
+[14:03:39] E11_temporal_seeds temporal80:20 seed 46 Random Forest + SMOTE        F1-macro=0.9414 PR-AUC=0.9794 latih=181s
+[14:05:25] E11_temporal_seeds temporal80:20 seed 46 XGBoost + ClassWeight        F1-macro=0.9347 PR-AUC=0.9840 latih=103s
+[14:07:07] E11_temporal_seeds temporal80:20 seed 46 Random Forest + ClassWeight  F1-macro=0.9486 PR-AUC=0.9848 latih=98s
+[14:08:55] E11_temporal_seeds temporal85:15 seed 46 XGBoost                      F1-macro=0.9071 PR-AUC=0.9740 latih=106s
+[14:11:25] E11_temporal_seeds temporal85:15 seed 46 Random Forest                F1-macro=0.9264 PR-AUC=0.9846 latih=146s
+[14:13:37] E11_temporal_seeds temporal85:15 seed 46 XGBoost + SMOTE              F1-macro=0.9161 PR-AUC=0.9812 latih=130s
+[14:16:49] E11_temporal_seeds temporal85:15 seed 46 Random Forest + SMOTE        F1-macro=0.9417 PR-AUC=0.9826 latih=187s
+[14:18:35] E11_temporal_seeds temporal85:15 seed 46 XGBoost + ClassWeight        F1-macro=0.9260 PR-AUC=0.9837 latih=104s
+[14:20:21] E11_temporal_seeds temporal85:15 seed 46 Random Forest + ClassWeight  F1-macro=0.9424 PR-AUC=0.9851 latih=102s
+[14:22:17] E12_ts_temporal temporalTS80:20 seed 42 XGBoost                      F1-macro=0.8995 PR-AUC=0.9823 latih=101s
+[14:24:32] E12_ts_temporal temporalTS80:20 seed 42 Random Forest                F1-macro=0.9104 PR-AUC=0.9858 latih=132s
+[14:26:42] E12_ts_temporal temporalTS80:20 seed 42 XGBoost + SMOTE              F1-macro=0.9397 PR-AUC=0.9841 latih=125s
+[14:29:38] E12_ts_temporal temporalTS80:20 seed 42 Random Forest + SMOTE        F1-macro=0.9461 PR-AUC=0.9880 latih=171s
+[14:31:21] E12_ts_temporal temporalTS80:20 seed 42 XGBoost + ClassWeight        F1-macro=0.9380 PR-AUC=0.9863 latih=100s
+[14:33:01] E12_ts_temporal temporalTS80:20 seed 42 Random Forest + ClassWeight  F1-macro=0.9546 PR-AUC=0.9882 latih=96s
+[14:35:17] E13_round  80:20     seed 42 XGBoost + SMOTE-round        F1-macro=0.9896 PR-AUC=0.9973 latih=130s
+[14:39:19] E13_round  80:20     seed 42 Random Forest + SMOTE-round  F1-macro=0.9878 PR-AUC=0.9921 latih=235s
+[14:41:39] E13_round  80:20     seed 43 XGBoost + SMOTE-round        F1-macro=0.9878 PR-AUC=0.9972 latih=133s
+[14:45:45] E13_round  80:20     seed 43 Random Forest + SMOTE-round  F1-macro=0.9866 PR-AUC=0.9925 latih=239s
+[14:48:31] E13_round  80:20     seed 44 XGBoost + SMOTE-round        F1-macro=0.9887 PR-AUC=0.9976 latih=158s
+[14:53:21] E13_round  80:20     seed 44 Random Forest + SMOTE-round  F1-macro=0.9879 PR-AUC=0.9951 latih=281s
+[14:55:57] E13_round  80:20     seed 45 XGBoost + SMOTE-round        F1-macro=0.9893 PR-AUC=0.9980 latih=149s
+[15:00:35] E13_round  80:20     seed 45 Random Forest + SMOTE-round  F1-macro=0.9886 PR-AUC=0.9935 latih=268s
+[15:03:17] E13_round  80:20     seed 46 XGBoost + SMOTE-round        F1-macro=0.9901 PR-AUC=0.9983 latih=154s
+[15:08:05] E13_round  80:20     seed 46 Random Forest + SMOTE-round  F1-macro=0.9887 PR-AUC=0.9952 latih=279s

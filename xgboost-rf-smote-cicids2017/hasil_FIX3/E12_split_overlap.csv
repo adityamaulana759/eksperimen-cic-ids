@@ -1,0 +1,17 @@
+﻿File,Class,N,N_test,Test_overlap_share
+friday-workinghours-afternoon-ddos.pcap_iscx.csv,BENIGN,13607,2722,1.0
+friday-workinghours-afternoon-ddos.pcap_iscx.csv,DDoS,128016,25604,1.0
+friday-workinghours-afternoon-portscan.pcap_iscx.csv,BENIGN,17629,3526,1.0
+friday-workinghours-afternoon-portscan.pcap_iscx.csv,PortScan,90819,18164,1.0
+friday-workinghours-morning.pcap_iscx.csv,BENIGN,25732,5147,1.0
+friday-workinghours-morning.pcap_iscx.csv,Other Attack,1953,391,1.0
+monday-workinghours.pcap_iscx.csv,BENIGN,71382,14277,0.2509630874833649
+thursday-workinghours-afternoon-infilteration.pcap_iscx.csv,BENIGN,35194,7039,1.0
+thursday-workinghours-afternoon-infilteration.pcap_iscx.csv,Other Attack,36,8,1.0
+thursday-workinghours-morning-webattacks.pcap_iscx.csv,BENIGN,21953,4391,1.0
+thursday-workinghours-morning-webattacks.pcap_iscx.csv,Web Attack,2143,429,1.0
+tuesday-workinghours.pcap_iscx.csv,BENIGN,57466,11494,0.24795545502001043
+tuesday-workinghours.pcap_iscx.csv,Brute Force,9152,1831,0.2419442927362097
+wednesday-workinghours.pcap_iscx.csv,BENIGN,57037,11408,0.24623071528751753
+wednesday-workinghours.pcap_iscx.csv,DoS,193733,38747,0.9998709577515679
+wednesday-workinghours.pcap_iscx.csv,Other Attack,11,3,1.0
