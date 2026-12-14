@@ -1,0 +1,686 @@
+{
+  "Random Forest | 90_10": {
+    "BENIGN": {
+      "precision": 0.9984003732462425,
+      "recall": 0.9986333333333334,
+      "f1-score": 0.9985168397020348,
+      "support": 30000.0
+    },
+    "DoS": {
+      "precision": 0.9991742361684558,
+      "recall": 0.9992773820584289,
+      "f1-score": 0.9992258064516129,
+      "support": 19374.0
+    },
+    "DDoS": {
+      "precision": 1.0,
+      "recall": 0.9997656616153726,
+      "f1-score": 0.999882817077458,
+      "support": 12802.0
+    },
+    "PortScan": {
+      "precision": 0.9979088707902267,
+      "recall": 0.9983483814137855,
+      "f1-score": 0.9981285777190665,
+      "support": 9082.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 915.0
+    },
+    "Web Attack": {
+      "precision": 0.9951923076923077,
+      "recall": 0.9672897196261683,
+      "f1-score": 0.981042654028436,
+      "support": 214.0
+    },
+    "Other Attack": {
+      "precision": 0.9438775510204082,
+      "recall": 0.925,
+      "f1-score": 0.9343434343434344,
+      "support": 200.0
+    },
+    "accuracy": 0.9986912257015719,
+    "macro avg": {
+      "precision": 0.9906504769882344,
+      "recall": 0.9840449254352984,
+      "f1-score": 0.9873057327602918,
+      "support": 72587.0
+    },
+    "weighted avg": {
+      "precision": 0.9986880278490916,
+      "recall": 0.9986912257015719,
+      "f1-score": 0.9986887644778755,
+      "support": 72587.0
+    }
+  },
+  "XGBoost | 90_10": {
+    "BENIGN": {
+      "precision": 0.9996330397651455,
+      "recall": 0.9988333333333334,
+      "f1-score": 0.999233026543951,
+      "support": 30000.0
+    },
+    "DoS": {
+      "precision": 0.9994325216673545,
+      "recall": 0.9999483844327449,
+      "f1-score": 0.9996903865008514,
+      "support": 19374.0
+    },
+    "DDoS": {
+      "precision": 0.9999218872051242,
+      "recall": 0.9999218872051242,
+      "f1-score": 0.9999218872051242,
+      "support": 12802.0
+    },
+    "PortScan": {
+      "precision": 0.9979109400769653,
+      "recall": 0.9993393525655142,
+      "f1-score": 0.9986246355284151,
+      "support": 9082.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 915.0
+    },
+    "Web Attack": {
+      "precision": 0.9953051643192489,
+      "recall": 0.9906542056074766,
+      "f1-score": 0.9929742388758782,
+      "support": 214.0
+    },
+    "Other Attack": {
+      "precision": 0.9554455445544554,
+      "recall": 0.965,
+      "f1-score": 0.9601990049751243,
+      "support": 200.0
+    },
+    "accuracy": 0.9992836182787551,
+    "macro avg": {
+      "precision": 0.9925212996554704,
+      "recall": 0.9933853090205991,
+      "f1-score": 0.9929490256613349,
+      "support": 72587.0
+    },
+    "weighted avg": {
+      "precision": 0.9992851122045532,
+      "recall": 0.9992836182787551,
+      "f1-score": 0.9992841358971932,
+      "support": 72587.0
+    }
+  },
+  "Random Forest + SMOTE | 90_10": {
+    "BENIGN": {
+      "precision": 0.998733164421923,
+      "recall": 0.9986,
+      "f1-score": 0.9986665777718514,
+      "support": 30000.0
+    },
+    "DoS": {
+      "precision": 0.999328997625684,
+      "recall": 0.999328997625684,
+      "f1-score": 0.999328997625684,
+      "support": 19374.0
+    },
+    "DDoS": {
+      "precision": 1.0,
+      "recall": 0.9997656616153726,
+      "f1-score": 0.999882817077458,
+      "support": 12802.0
+    },
+    "PortScan": {
+      "precision": 0.9979088707902267,
+      "recall": 0.9983483814137855,
+      "f1-score": 0.9981285777190665,
+      "support": 9082.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 915.0
+    },
+    "Web Attack": {
+      "precision": 0.9953051643192489,
+      "recall": 0.9906542056074766,
+      "f1-score": 0.9929742388758782,
+      "support": 214.0
+    },
+    "Other Attack": {
+      "precision": 0.9362745098039216,
+      "recall": 0.955,
+      "f1-score": 0.9455445544554455,
+      "support": 200.0
+    },
+    "accuracy": 0.9988427679887583,
+    "macro avg": {
+      "precision": 0.9896501009944292,
+      "recall": 0.9916710351803312,
+      "f1-score": 0.9906465376464835,
+      "support": 72587.0
+    },
+    "weighted avg": {
+      "precision": 0.9988462604088836,
+      "recall": 0.9988427679887583,
+      "f1-score": 0.9988442324140168,
+      "support": 72587.0
+    }
+  },
+  "XGBoost + SMOTE | 90_10": {
+    "BENIGN": {
+      "precision": 0.9998665020191569,
+      "recall": 0.9986333333333334,
+      "f1-score": 0.9992495372146157,
+      "support": 30000.0
+    },
+    "DoS": {
+      "precision": 0.9995356516355381,
+      "recall": 0.9999483844327449,
+      "f1-score": 0.9997419754360615,
+      "support": 19374.0
+    },
+    "DDoS": {
+      "precision": 0.9999218872051242,
+      "recall": 0.9999218872051242,
+      "f1-score": 0.9999218872051242,
+      "support": 12802.0
+    },
+    "PortScan": {
+      "precision": 0.9979109400769653,
+      "recall": 0.9993393525655142,
+      "f1-score": 0.9986246355284151,
+      "support": 9082.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 915.0
+    },
+    "Web Attack": {
+      "precision": 0.9907407407407407,
+      "recall": 1.0,
+      "f1-score": 0.9953488372093023,
+      "support": 214.0
+    },
+    "Other Attack": {
+      "precision": 0.9299065420560748,
+      "recall": 0.995,
+      "f1-score": 0.961352657004831,
+      "support": 200.0
+    },
+    "accuracy": 0.99931117142188,
+    "macro avg": {
+      "precision": 0.9882688948190858,
+      "recall": 0.9989775653623881,
+      "f1-score": 0.9934627899426215,
+      "support": 72587.0
+    },
+    "weighted avg": {
+      "precision": 0.9993253028788952,
+      "recall": 0.99931117142188,
+      "f1-score": 0.9993149086058047,
+      "support": 72587.0
+    }
+  },
+  "Random Forest | 80_20": {
+    "BENIGN": {
+      "precision": 0.9982673019892706,
+      "recall": 0.9986333333333334,
+      "f1-score": 0.998450284114579,
+      "support": 60000.0
+    },
+    "DoS": {
+      "precision": 0.9991224221149627,
+      "recall": 0.9990192789119158,
+      "f1-score": 0.9990708478513357,
+      "support": 38747.0
+    },
+    "DDoS": {
+      "precision": 0.9999218780516386,
+      "recall": 0.9998437683084014,
+      "f1-score": 0.9998828216545582,
+      "support": 25603.0
+    },
+    "PortScan": {
+      "precision": 0.9984029957596784,
+      "recall": 0.9981281656022902,
+      "f1-score": 0.9982655617652727,
+      "support": 18164.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 0.9989071038251366,
+      "f1-score": 0.9994532531437944,
+      "support": 1830.0
+    },
+    "Web Attack": {
+      "precision": 0.9976133651551312,
+      "recall": 0.9743589743589743,
+      "f1-score": 0.9858490566037735,
+      "support": 429.0
+    },
+    "Other Attack": {
+      "precision": 0.9301745635910225,
+      "recall": 0.9325,
+      "f1-score": 0.9313358302122348,
+      "support": 400.0
+    },
+    "accuracy": 0.9986361100204584,
+    "macro avg": {
+      "precision": 0.9890717895231005,
+      "recall": 0.9859129463342933,
+      "f1-score": 0.9874725221922213,
+      "support": 145173.0
+    },
+    "weighted avg": {
+      "precision": 0.9986366089208569,
+      "recall": 0.9986361100204584,
+      "f1-score": 0.9986359293113567,
+      "support": 145173.0
+    }
+  },
+  "XGBoost | 80_20": {
+    "BENIGN": {
+      "precision": 0.9995663414227337,
+      "recall": 0.9988166666666667,
+      "f1-score": 0.9991913634279521,
+      "support": 60000.0
+    },
+    "DoS": {
+      "precision": 0.9995613921927811,
+      "recall": 0.9998709577515679,
+      "f1-score": 0.999716151007664,
+      "support": 38747.0
+    },
+    "DDoS": {
+      "precision": 0.9999609405515194,
+      "recall": 0.9999218841542007,
+      "f1-score": 0.9999414119714871,
+      "support": 25603.0
+    },
+    "PortScan": {
+      "precision": 0.9984052790761617,
+      "recall": 0.9995595683770094,
+      "f1-score": 0.9989820902913422,
+      "support": 18164.0
+    },
+    "Brute Force": {
+      "precision": 0.9989082969432315,
+      "recall": 1.0,
+      "f1-score": 0.9994538503549972,
+      "support": 1830.0
+    },
+    "Web Attack": {
+      "precision": 0.9953271028037384,
+      "recall": 0.993006993006993,
+      "f1-score": 0.9941656942823804,
+      "support": 429.0
+    },
+    "Other Attack": {
+      "precision": 0.9296116504854369,
+      "recall": 0.9575,
+      "f1-score": 0.9433497536945813,
+      "support": 400.0
+    },
+    "accuracy": 0.9992698366776191,
+    "macro avg": {
+      "precision": 0.9887630004965147,
+      "recall": 0.9926680099937768,
+      "f1-score": 0.9906857592900578,
+      "support": 145173.0
+    },
+    "weighted avg": {
+      "precision": 0.9992757700773612,
+      "recall": 0.9992698366776191,
+      "f1-score": 0.9992721215239997,
+      "support": 145173.0
+    }
+  },
+  "Random Forest + SMOTE | 80_20": {
+    "BENIGN": {
+      "precision": 0.9983335277550952,
+      "recall": 0.99845,
+      "f1-score": 0.9983917604806386,
+      "support": 60000.0
+    },
+    "DoS": {
+      "precision": 0.9992770462174025,
+      "recall": 0.9988386197641108,
+      "f1-score": 0.999057784891,
+      "support": 38747.0
+    },
+    "DDoS": {
+      "precision": 0.999921875,
+      "recall": 0.9998047103855017,
+      "f1-score": 0.9998632892603949,
+      "support": 25603.0
+    },
+    "PortScan": {
+      "precision": 0.9984029957596784,
+      "recall": 0.9981281656022902,
+      "f1-score": 0.9982655617652727,
+      "support": 18164.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 0.9989071038251366,
+      "f1-score": 0.9994532531437944,
+      "support": 1830.0
+    },
+    "Web Attack": {
+      "precision": 0.9953379953379954,
+      "recall": 0.9953379953379954,
+      "f1-score": 0.9953379953379954,
+      "support": 429.0
+    },
+    "Other Attack": {
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1-score": 0.926829268292683,
+      "support": 400.0
+    },
+    "accuracy": 0.9986154450207684,
+    "macro avg": {
+      "precision": 0.9851479064045823,
+      "recall": 0.9913523707021479,
+      "f1-score": 0.9881712733102541,
+      "support": 145173.0
+    },
+    "weighted avg": {
+      "precision": 0.9986285047329735,
+      "recall": 0.9986154450207684,
+      "f1-score": 0.9986204338232207,
+      "support": 145173.0
+    }
+  },
+  "XGBoost + SMOTE | 80_20": {
+    "BENIGN": {
+      "precision": 0.9997163073226086,
+      "recall": 0.99845,
+      "f1-score": 0.9990827524098596,
+      "support": 60000.0
+    },
+    "DoS": {
+      "precision": 0.9995355917335329,
+      "recall": 0.9998451493018814,
+      "f1-score": 0.9996903465538152,
+      "support": 38747.0
+    },
+    "DDoS": {
+      "precision": 0.9999609405515194,
+      "recall": 0.9999218841542007,
+      "f1-score": 0.9999414119714871,
+      "support": 25603.0
+    },
+    "PortScan": {
+      "precision": 0.998460100093494,
+      "recall": 0.9995045144241357,
+      "f1-score": 0.9989820342806834,
+      "support": 18164.0
+    },
+    "Brute Force": {
+      "precision": 0.9989082969432315,
+      "recall": 1.0,
+      "f1-score": 0.9994538503549972,
+      "support": 1830.0
+    },
+    "Web Attack": {
+      "precision": 0.988479262672811,
+      "recall": 1.0,
+      "f1-score": 0.9942062572421785,
+      "support": 429.0
+    },
+    "Other Attack": {
+      "precision": 0.8906605922551253,
+      "recall": 0.9775,
+      "f1-score": 0.932061978545888,
+      "support": 400.0
+    },
+    "accuracy": 0.999180288345629,
+    "macro avg": {
+      "precision": 0.9822458702246176,
+      "recall": 0.9964602211257454,
+      "f1-score": 0.9890598044798441,
+      "support": 145173.0
+    },
+    "weighted avg": {
+      "precision": 0.9992101648053654,
+      "recall": 0.999180288345629,
+      "f1-score": 0.9991893566008655,
+      "support": 145173.0
+    }
+  },
+  "Random Forest | 70_30": {
+    "BENIGN": {
+      "precision": 0.9982786575750172,
+      "recall": 0.9987888888888888,
+      "f1-score": 0.9985337080523866,
+      "support": 90000.0
+    },
+    "DoS": {
+      "precision": 0.999225606608157,
+      "recall": 0.9990536820371645,
+      "f1-score": 0.9991396369267831,
+      "support": 58120.0
+    },
+    "DDoS": {
+      "precision": 0.9998958333333333,
+      "recall": 0.999765655513605,
+      "f1-score": 0.9998307401861858,
+      "support": 38405.0
+    },
+    "PortScan": {
+      "precision": 0.9986780258519389,
+      "recall": 0.9981648682375395,
+      "f1-score": 0.9984213811079702,
+      "support": 27246.0
+    },
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 0.9992714025500911,
+      "f1-score": 0.9996355685131195,
+      "support": 2745.0
+    },
+    "Web Attack": {
+      "precision": 0.9984202211690363,
+      "recall": 0.9828926905132193,
+      "f1-score": 0.9905956112852664,
+      "support": 643.0
+    },
+    "Other Attack": {
+      "precision": 0.9327731092436975,
+      "recall": 0.925,
+      "f1-score": 0.9288702928870293,
+      "support": 600.0
+    },
+    "accuracy": 0.9987095826119701,
+    "macro avg": {
+      "precision": 0.9896102076830259,
+      "recall": 0.9861338839629299,
+      "f1-score": 0.9878609912798202,
+      "support": 217759.0
+    },
+    "weighted avg": {
+      "precision": 0.9987082071331342,
+      "recall": 0.9987095826119701,
+      "f1-score": 0.9987086308201948,
+      "support": 217759.0
+    }
+  },
+  "XGBoost | 70_30": {
+    "BENIGN": {
+      "precision": 0.9995108447932763,
+      "recall": 0.9989666666666667,
+      "f1-score": 0.9992386816411134,
+      "support": 90000.0
+    },
+    "DoS": {
+      "precision": 0.9995871535960642,
+      "recall": 0.9998107364074329,
+      "f1-score": 0.9996989325006667,
+      "support": 58120.0
+    },
+    "DDoS": {
+      "precision": 0.9999739603676796,
+      "recall": 0.9999218851712016,
+      "f1-score": 0.9999479220914488,
+      "support": 38405.0
+    },
+    "PortScan": {
+      "precision": 0.998679916394705,
+      "recall": 0.9995962710122587,
+      "f1-score": 0.9991378835959426,
+      "support": 27246.0
+    },
+    "Brute Force": {
+      "precision": 0.9992719330178377,
+      "recall": 1.0,
+      "f1-score": 0.9996358339402768,
+      "support": 2745.0
+    },
+    "Web Attack": {
+      "precision": 0.9953125,
+      "recall": 0.9906687402799378,
+      "f1-score": 0.9929851909586905,
+      "support": 643.0
+    },
+    "Other Attack": {
+      "precision": 0.9332247557003257,
+      "recall": 0.955,
+      "f1-score": 0.943986820428336,
+      "support": 600.0
+    },
+    "accuracy": 0.9993065728626601,
+    "macro avg": {
+      "precision": 0.9893658662671269,
+      "recall": 0.9919948999339283,
+      "f1-score": 0.9906616093080677,
+      "support": 217759.0
+    },
+    "weighted avg": {
+      "precision": 0.9993108739269703,
+      "recall": 0.9993065728626601,
+      "f1-score": 0.9993082993732778,
+      "support": 217759.0
+    }
+  },
+  "Random Forest + SMOTE | 70_30": {
+    "BENIGN": {
+      "precision": 0.9984224676161486,
+      "recall": 0.9985777777777778,
+      "f1-score": 0.9985001166575933,
+      "support": 90000.0
+    },
+    "DoS": {
+      "precision": 0.9992943930058859,
+      "recall": 0.9990536820371645,
+      "f1-score": 0.9991740230241082,
+      "support": 58120.0
+    },
+    "DDoS": {
+      "precision": 0.999921875,
+      "recall": 0.9997916937898711,
+      "f1-score": 0.9998567801575419,
+      "support": 38405.0
+    },
+    "PortScan": {
+      "precision": 0.9987147001579083,
+      "recall": 0.9981648682375395,
+      "f1-score": 0.9984397085008352,
+      "support": 27246.0
+    },
+    "Brute Force": {
+      "precision": 0.9989075018208303,
+      "recall": 0.9992714025500911,
+      "f1-score": 0.9990894190493534,
+      "support": 2745.0
+    },
+    "Web Attack": {
+      "precision": 0.9953198127925117,
+      "recall": 0.9922239502332815,
+      "f1-score": 0.9937694704049844,
+      "support": 643.0
+    },
+    "Other Attack": {
+      "precision": 0.9066022544283414,
+      "recall": 0.9383333333333334,
+      "f1-score": 0.9221949221949222,
+      "support": 600.0
+    },
+    "accuracy": 0.9986912136811796,
+    "macro avg": {
+      "precision": 0.9853118578316609,
+      "recall": 0.9893452439941512,
+      "f1-score": 0.9872892057127627,
+      "support": 217759.0
+    },
+    "weighted avg": {
+      "precision": 0.9987001484283707,
+      "recall": 0.9986912136811796,
+      "f1-score": 0.9986949050794067,
+      "support": 217759.0
+    }
+  },
+  "XGBoost + SMOTE | 70_30": {
+    "BENIGN": {
+      "precision": 0.9997664045206287,
+      "recall": 0.9986444444444444,
+      "f1-score": 0.9992051095336828,
+      "support": 90000.0
+    },
+    "DoS": {
+      "precision": 0.9996559317368566,
+      "recall": 0.9997935306262904,
+      "f1-score": 0.9997247264469066,
+      "support": 58120.0
+    },
+    "DDoS": {
+      "precision": 0.9999739596895995,
+      "recall": 0.9998958468949356,
+      "f1-score": 0.999934901766766,
+      "support": 38405.0
+    },
+    "PortScan": {
+      "precision": 0.99864339664149,
+      "recall": 0.999669676282757,
+      "f1-score": 0.9991562729273661,
+      "support": 27246.0
+    },
+    "Brute Force": {
+      "precision": 0.9992719330178377,
+      "recall": 1.0,
+      "f1-score": 0.9996358339402768,
+      "support": 2745.0
+    },
+    "Web Attack": {
+      "precision": 0.9877112135176651,
+      "recall": 1.0,
+      "f1-score": 0.9938176197836167,
+      "support": 643.0
+    },
+    "Other Attack": {
+      "precision": 0.8951367781155015,
+      "recall": 0.9816666666666667,
+      "f1-score": 0.9364069952305246,
+      "support": 600.0
+    },
+    "accuracy": 0.9992744272337768,
+    "macro avg": {
+      "precision": 0.9828799453199399,
+      "recall": 0.9970957378450134,
+      "f1-score": 0.9896973513755913,
+      "support": 217759.0
+    },
+    "weighted avg": {
+      "precision": 0.9993028940226163,
+      "recall": 0.9992744272337768,
+      "f1-score": 0.9992828859633015,
+      "support": 217759.0
+    }
+  }
+}

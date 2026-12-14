@@ -16,6 +16,4 @@ venv/
 
 # Hasil eksperimen (CSV kecil) tetap disertakan
 !xgboost-rf-smote-cicids2017/**/*.csv
-# Model dan prediksi mentah terlalu besar
-*.joblib
-*.npz
+# Model (.joblib) dan prediksi (.npz) hasil eksperimen ikut disertakan
