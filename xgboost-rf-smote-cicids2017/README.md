@@ -14,6 +14,7 @@ Notebooks, configuration, environment, and per-run results for the manuscript ab
 | `hasil_IDS_CICIDS2017_20261122_191408/` | Results of the first-version notebook (FIX) |
 | `hasil_IDS_CICIDS2017_20261122_210112/` | Results of the main notebook (FIX2) |
 | `hasil_FIX3/` | Results of E1–E13 per run and seed, run log, `environment_and_config.json`, and `environment_and_config_FIX5.json` |
+| `hasil_FIX6/` | Results of FIX6: E1 rerun with the natural-proportion test, per run and seed |
 | `requirements.txt` | Python packages |
 
 `environment_and_config.json` records the FIX4 run (E10), so the E1–E9 switches appear as `false`. `environment_and_config_FIX5.json` records the FIX5 run (E11–E13).
@@ -38,6 +39,16 @@ Notebooks, configuration, environment, and per-run results for the manuscript ab
 
 Trained models (`models/*.joblib`) and raw predictions (`.npz`) are included.
 
+## Result files in `hasil_FIX6/`
+
+| File | Content |
+|---|---|
+| `E1_main.csv` | Main comparison rerun: 3 splits × 5 seeds (42–46) × 4 configurations (60 rows) |
+| `Tabel6_natural_prior_ringkasan.csv` | Table 6 summary: mean and standard deviation per split and model on the natural class proportion |
+| `natural_prior/` | Natural class proportion results per run |
+| `predictions/cm_*.csv` | Confusion matrices per run |
+| `environment_and_config.json`, `logs/progress.log` | Run environment, configuration and log |
+
 ## Running
 
 Download CIC-IDS2017 from <https://www.unb.ca/cic/datasets/ids-2017.html>, then:
@@ -46,4 +57,4 @@ Download CIC-IDS2017 from <https://www.unb.ca/cic/datasets/ids-2017.html>, then:
 pip install -r requirements.txt
 ```
 
-Run the notebooks in the order FIX2, FIX3, FIX4, FIX5 and select the dataset file when prompted. FIX3, FIX4 and FIX5 resume from an existing `hasil_FIX3/`; move that folder away to rerun from scratch.
+Run the notebooks in the order FIX2, FIX3, FIX4, FIX5, FIX6 and select the dataset file when prompted. FIX3, FIX4 and FIX5 resume from an existing `hasil_FIX3/`; move that folder away to rerun from scratch. FIX6 writes to its own `hasil_FIX6/` folder and resumes from it in the same way.
